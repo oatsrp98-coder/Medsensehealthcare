@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEDPRO Medical Instruments — เครื่องมือแพทย์ครบวงจร</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<!-- ════════ ข้อมูลสินค้าและบริษัท (แก้ไขผ่านโหมดจัดการได้ ไม่ต้องแก้ตรงนี้) ════════ -->
+<script id="site-data" type="application/json">
+{
+  "settings": {
+    "company": "MEDPRO Medical Instruments Co., Ltd.",
+    "companyTh": "บริษัท เมดโปร เมดิคอล อินสทรูเมนท์ จำกัด",
+    "tagline": "เครื่องมือแพทย์มาตรฐานสากล เพื่อทุกชีวิตที่ไว้วางใจ",
+    "about": "ผู้นำเข้าและจัดจำหน่ายเครื่องมือแพทย์ครบวงจรสำหรับโรงพยาบาลและสถานพยาบาลทั่วประเทศ ด้วยทีมวิศวกรชีวการแพทย์ที่พร้อมดูแลตั้งแต่การติดตั้ง อบรมการใช้งาน ไปจนถึงบริการหลังการขายตลอดอายุการใช้งาน",
+    "phone": "055-000-000",
+    "email": "sales@medpro.co.th",
+    "line": "@medpro",
+    "address": "99/9 ถนนสิงหวัฒน์ ตำบลในเมือง อำเภอเมือง จังหวัดพิษณุโลก 65000"
+  },
+  "products": [
+    {
+      "id": "p1",
+      "name": "เครื่องช่วยหายใจชนิดเคลื่อนย้าย",
+      "model": "D-Tiger 6000S",
+      "category": "เครื่องช่วยหายใจ",
+      "brand": "D-Tiger",
+      "price": 850000,
+      "desc": "เครื่องช่วยหายใจสำหรับการเคลื่อนย้ายผู้ป่วยทั้งภายในและภายนอกโรงพยาบาล รองรับโหมดการช่วยหายใจครบถ้วนทั้ง Invasive และ Non-invasive พร้อมแบตเตอรี่ใช้งานต่อเนื่องยาวนาน",
+      "specs": ["โหมด VCV / PCV / SIMV / CPAP / BiPAP", "หน้าจอสัมผัสสี 8 นิ้ว", "แบตเตอรี่ใช้งานต่อเนื่อง 8 ชั่วโมง", "น้ำหนักเพียง 5.5 กก. พร้อมขายึดเตียงและรถเข็น"],
+      "image": null
+    },
+    {
+      "id": "p2",
+      "name": "เครื่องติดตามการทำงานของหัวใจและสัญญาณชีพข้างเตียง",
+      "model": "VS-2400",
+      "category": "เครื่องติดตามผู้ป่วย",
+      "brand": "VitalScan",
+      "price": 320000,
+      "desc": "เครื่องมอนิเตอร์ข้างเตียงสำหรับติดตามสัญญาณชีพผู้ป่วยแบบต่อเนื่อง วัดค่า ECG, SpO2, NIBP, อุณหภูมิ และอัตราการหายใจ เชื่อมต่อระบบเซ็นทรัลมอนิเตอร์ได้",
+      "specs": ["หน้าจอสี 12.1 นิ้ว ความละเอียดสูง", "วัด ECG 3/5 Lead, SpO2, NIBP, TEMP, RESP", "เชื่อมต่อ Central Monitoring ผ่าน LAN/Wi-Fi", "บันทึกข้อมูลย้อนหลัง 120 ชั่วโมง"],
+      "image": null
+    },
+    {
+      "id": "p3",
+      "name": "เครื่องกดหน้าอกนวดหัวใจอัตโนมัติ",
+      "model": "CPR-X2",
+      "category": "อุปกรณ์ช่วยชีวิต",
+      "brand": "LifeForce",
+      "price": 690000,
+      "desc": "เครื่องช่วยกดหน้าอกผู้ป่วยหัวใจหยุดเต้นแบบอัตโนมัติ ให้แรงกดสม่ำเสมอตามมาตรฐาน CPR Guidelines ลดความเหนื่อยล้าของผู้ปฏิบัติงานระหว่างการช่วยฟื้นคืนชีพ",
+      "specs": ["ความลึกการกด 5.3 ซม. อัตรา 102 ครั้ง/นาที", "โหมด 30:2 และโหมดกดต่อเนื่อง", "แบตเตอรี่ใช้งาน 45 นาทีต่อก้อน", "ทำงานได้ขณะเคลื่อนย้ายผู้ป่วย"],
+      "image": null
+    },
+    {
+      "id": "p4",
+      "name": "เครื่องกระตุกหัวใจไฟฟ้าชนิดอัตโนมัติ (AED)",
+      "model": "HeartSafe Pro",
+      "category": "อุปกรณ์ช่วยชีวิต",
+      "brand": "HeartSafe",
+      "price": 95000,
+      "desc": "เครื่อง AED พร้อมคำแนะนำเสียงภาษาไทย วิเคราะห์จังหวะหัวใจอัตโนมัติ เหมาะสำหรับติดตั้งในพื้นที่สาธารณะ หน่วยงาน และรถพยาบาล",
+      "specs": ["คำแนะนำเสียงภาษาไทยทุกขั้นตอน", "พลังงานช็อกแบบ Biphasic ปรับอัตโนมัติ", "แผ่นอิเล็กโทรดใช้ได้ทั้งผู้ใหญ่และเด็ก", "มาตรฐาน IP55 ทนฝุ่นและละอองน้ำ"],
+      "image": null
+    },
+    {
+      "id": "p5",
+      "name": "เครื่องควบคุมการให้สารละลายทางหลอดเลือดดำ",
+      "model": "IF-700",
+      "category": "เครื่องมือหอผู้ป่วย",
+      "brand": "InfuTech",
+      "price": 58000,
+      "desc": "Infusion Pump ความแม่นยำสูงสำหรับควบคุมอัตราการให้สารน้ำและยาทางหลอดเลือดดำ พร้อมระบบเตือนครบถ้วนตามมาตรฐานความปลอดภัย",
+      "specs": ["อัตราการไหล 0.1–1,200 มล./ชม.", "ระบบเตือน Occlusion / Air-in-line / ใกล้หมด", "ใช้ได้กับชุดให้สารน้ำมาตรฐานทั่วไป", "แบตเตอรี่สำรองใช้งาน 6 ชั่วโมง"],
+      "image": null
+    },
+    {
+      "id": "p6",
+      "name": "โคมไฟผ่าตัดชนิดแอลอีดี แบบติดเพดาน",
+      "model": "SL-160 LED",
+      "category": "ครุภัณฑ์ห้องผ่าตัด",
+      "brand": "SurgiLight",
+      "price": 480000,
+      "desc": "โคมไฟผ่าตัด LED ความเข้มแสงสูง ปรับโฟกัสและขนาดลำแสงได้ ค่าความถูกต้องของสีสูงเหมาะสำหรับงานศัลยกรรมทุกประเภท",
+      "specs": ["ความเข้มแสงสูงสุด 160,000 ลักซ์", "ค่าความถูกต้องของสี Ra ≥ 96", "ปรับอุณหภูมิสี 3,500–5,000 K", "อายุการใช้งานหลอด LED มากกว่า 50,000 ชม."],
+      "image": null
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --paper:#F6FAFA;
+  --surface:#FFFFFF;
+  --mint:#E2F1F0;
+  --ink:#0B2B30;
+  --ink-soft:#3E5C60;
+  --teal:#0E5C63;
+  --teal-deep:#093F45;
+  --cyan:#1CB5C2;
+  --amber:#E8A33D;
+  --line:#CFE3E2;
+  --danger:#C0392B;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,43,48,.08);
+  --font-display:'Prompt',sans-serif;
+  --font-body:'Sarabun',sans-serif;
+  --font-mono:'IBM Plex Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,.display{font-family:var(--font-display)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:4px}
+
+/* ───── โครงหลัก ───── */
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.14em;color:var(--teal);text-transform:uppercase;display:inline-flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--cyan)}
+section{padding:72px 0}
+.section-head{margin-bottom:36px}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:600;margin-top:8px}
+
+/* ───── แถบนำทาง ───── */
+header.site{position:sticky;top:0;z-index:60;background:rgba(246,250,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:700;font-size:1.12rem;color:var(--teal-deep)}
+.logo .mark{width:36px;height:36px;border-radius:10px;background:var(--teal);display:grid;place-items:center;color:#fff;flex:0 0 auto}
+.nav-links{display:flex;gap:26px;align-items:center;font-weight:600;font-size:.95rem}
+.nav-links a{color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover{color:var(--teal);border-color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:none;border-radius:999px;padding:11px 22px;font-weight:600;font-size:.95rem;transition:.2s}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:var(--teal-deep);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+.btn-ghost:hover{background:var(--mint)}
+.btn-amber{background:var(--amber);color:#3D2A09}
+.btn-amber:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.btn-sm{padding:7px 14px;font-size:.85rem}
+.btn-danger{background:#FBEAE7;color:var(--danger);border:1px solid #EFC4BD}
+.menu-btn{display:none;background:none;border:none;font-size:1.6rem;color:var(--teal)}
+
+/* ───── ฮีโร่ ───── */
+.hero{padding:84px 0 0;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);font-weight:700;line-height:1.25;color:var(--teal-deep)}
+.hero h1 em{font-style:normal;color:var(--cyan)}
+.hero p.lead{margin:18px 0 30px;font-size:1.08rem;color:var(--ink-soft);max-width:34rem}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.device-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px;position:relative}
+.device-card .tag{position:absolute;top:-12px;left:22px;background:var(--cyan);color:#fff;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;padding:4px 12px;border-radius:999px}
+.device-card h3{font-size:1.05rem;margin-bottom:4px}
+.device-card .model{font-family:var(--font-mono);font-size:.8rem;color:var(--teal);margin-bottom:14px}
+.device-card ul{list-style:none;font-size:.9rem;color:var(--ink-soft)}
+.device-card li{padding:7px 0;border-top:1px dashed var(--line);display:flex;gap:10px}
+.device-card li::before{content:"+";color:var(--cyan);font-family:var(--font-mono);font-weight:600}
+/* เส้น ECG — ลายเซ็นของหน้า */
+.ecg-band{margin-top:64px;height:96px;background:var(--teal-deep);position:relative;overflow:hidden}
+.ecg-band svg{position:absolute;inset:0;width:100%;height:100%}
+.ecg-grid line{stroke:rgba(255,255,255,.06);stroke-width:1}
+.ecg-path{fill:none;stroke:var(--cyan);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;
+  stroke-dasharray:1400;stroke-dashoffset:1400;animation:ecg 5s linear infinite}
+@keyframes ecg{to{stroke-dashoffset:-1400}}
+@media (prefers-reduced-motion:reduce){.ecg-path{animation:none;stroke-dashoffset:0}}
+
+/* ───── แคตตาล็อก ───── */
+.catalog-tools{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:28px}
+.search-box{flex:1;min-width:220px;display:flex;align-items:center;gap:10px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:10px 18px}
+.search-box input{border:none;outline:none;flex:1;font-family:inherit;font-size:.95rem;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:600;color:var(--ink-soft);transition:.18s}
+.chip:hover{border-color:var(--cyan)}
+.chip.active{background:var(--teal);border-color:var(--teal);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.22s;cursor:pointer}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--cyan)}
+.card .thumb{aspect-ratio:4/3;background:var(--mint);display:grid;place-items:center;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .cat{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--cyan);text-transform:uppercase}
+.card h3{font-size:1rem;font-weight:600;line-height:1.45}
+.card .model-strip{font-family:var(--font-mono);font-size:.78rem;color:var(--teal);background:var(--mint);border-radius:6px;padding:4px 10px;align-self:flex-start}
+.card .price{margin-top:auto;font-family:var(--font-display);font-weight:600;color:var(--teal-deep)}
+.empty{padding:48px;text-align:center;color:var(--ink-soft);border:1.5px dashed var(--line);border-radius:var(--radius)}
+
+/* ───── โมดัลรายละเอียดสินค้า ───── */
+.modal{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal .backdrop{position:absolute;inset:0;background:rgba(9,63,69,.55);backdrop-filter:blur(3px)}
+.modal .panel{position:relative;background:var(--surface);border-radius:var(--radius);max-width:860px;width:100%;max-height:90vh;overflow:auto;box-shadow:var(--shadow)}
+.modal .close{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:none;background:var(--mint);color:var(--teal);font-size:1.1rem;z-index:2}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.detail .photo{background:var(--mint);min-height:320px;display:grid;place-items:center}
+.detail .photo img{width:100%;height:100%;object-fit:cover}
+.detail .info{padding:34px 32px}
+.detail .info .cat{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;color:var(--cyan);text-transform:uppercase}
+.detail h3{font-size:1.3rem;margin:6px 0 2px}
+.detail .model{font-family:var(--font-mono);font-size:.85rem;color:var(--teal);margin-bottom:16px}
+.detail p{color:var(--ink-soft);font-size:.95rem;margin-bottom:18px}
+.detail ul{list-style:none;margin-bottom:20px}
+.detail li{padding:8px 0;border-top:1px dashed var(--line);font-size:.92rem;display:flex;gap:10px}
+.detail li::before{content:"▸";color:var(--cyan)}
+.detail .price{font-family:var(--font-display);font-size:1.25rem;font-weight:700;color:var(--teal-deep);margin-bottom:18px}
+
+/* ───── เกี่ยวกับเรา / ติดต่อ ───── */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.about-grid p{color:var(--ink-soft);font-size:1.02rem}
+.value-list{display:grid;gap:14px;margin-top:8px}
+.value{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--cyan);border-radius:10px;padding:16px 18px}
+.value b{font-family:var(--font-display);display:block;margin-bottom:2px;color:var(--teal-deep)}
+.value span{font-size:.9rem;color:var(--ink-soft)}
+.contact{background:var(--teal-deep);color:#EAF6F5;border-radius:var(--radius)}
+.contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:52px}
+.contact h2{font-size:1.7rem;margin-top:8px;color:#fff}
+.contact .eyebrow{color:var(--cyan)}
+.contact-list{list-style:none;display:grid;gap:16px;font-size:1rem}
+.contact-list li{display:flex;gap:14px;align-items:flex-start}
+.contact-list .ic{width:38px;height:38px;flex:0 0 auto;border-radius:10px;background:rgba(28,181,194,.18);display:grid;place-items:center;color:var(--cyan)}
+footer.site{padding:28px 0;border-top:1px solid var(--line);color:var(--ink-soft);font-size:.88rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* ───── แผงจัดการสินค้า ───── */
+.admin-fab{position:fixed;right:22px;bottom:22px;z-index:70;box-shadow:var(--shadow)}
+.drawer{position:fixed;inset:0;z-index:90;display:none}
+.drawer.open{display:block}
+.drawer .backdrop{position:absolute;inset:0;background:rgba(9,63,69,.5)}
+.drawer .sheet{position:absolute;top:0;right:0;height:100%;width:min(560px,100%);background:var(--paper);box-shadow:-12px 0 36px rgba(0,0,0,.18);display:flex;flex-direction:column}
+.sheet-head{padding:20px 24px;background:var(--surface);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.sheet-head h3{font-size:1.1rem;color:var(--teal-deep)}
+.sheet-body{flex:1;overflow:auto;padding:22px 24px;display:grid;gap:22px;align-content:start}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap}
+.admin-list{display:grid;gap:10px}
+.admin-item{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;gap:12px;align-items:center}
+.admin-item .mini{width:54px;height:42px;border-radius:8px;background:var(--mint);overflow:hidden;flex:0 0 auto;display:grid;place-items:center}
+.admin-item .mini img{width:100%;height:100%;object-fit:cover}
+.admin-item .t{flex:1;min-width:0}
+.admin-item .t b{display:block;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.admin-item .t span{font-family:var(--font-mono);font-size:.72rem;color:var(--teal)}
+.form{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:grid;gap:14px}
+.form h4{font-family:var(--font-display);color:var(--teal-deep)}
+.field label{display:block;font-weight:600;font-size:.86rem;margin-bottom:5px}
+.field input,.field textarea,.field select{width:100%;border:1.5px solid var(--line);border-radius:9px;padding:10px 13px;font-family:inherit;font-size:.93rem;background:#fff;color:var(--ink)}
+.field textarea{min-height:88px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--cyan)}
+.field .hint{font-size:.78rem;color:var(--ink-soft);margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.img-drop{border:2px dashed var(--line);border-radius:10px;padding:16px;text-align:center;color:var(--ink-soft);font-size:.88rem;cursor:pointer;transition:.2s;background:var(--paper)}
+.img-drop:hover{border-color:var(--cyan);color:var(--teal)}
+.img-drop img{max-height:140px;margin:0 auto 8px;border-radius:8px}
+.form-actions{display:flex;gap:10px;justify-content:flex-end}
+.note{font-size:.82rem;color:var(--ink-soft);background:var(--mint);border-radius:10px;padding:12px 14px;line-height:1.6}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--teal-deep);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:120}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ───── เลย์เอาต์ PDF (แสดงเฉพาะตอนพิมพ์) ───── */
+#pdf-root{display:none}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff}
+  header.site,.hero,.ecg-band,section,.contact,footer.site,.admin-fab,.drawer,.modal,.toast{display:none !important}
+  #pdf-root{display:block;font-family:var(--font-body);color:var(--ink)}
+  .pdf-cover{height:92vh;display:flex;flex-direction:column;justify-content:center;border:3px solid var(--teal);border-radius:6px;padding:60px;page-break-after:always}
+  .pdf-cover .mono{font-family:var(--font-mono);color:var(--teal);letter-spacing:.15em;font-size:11pt;margin-bottom:18px}
+  .pdf-cover h1{font-family:var(--font-display);font-size:30pt;color:var(--teal-deep);line-height:1.3;margin-bottom:8px}
+  .pdf-cover h2{font-family:var(--font-display);font-size:15pt;font-weight:500;color:var(--ink-soft);margin-bottom:34px}
+  .pdf-cover .meta{margin-top:auto;font-size:10.5pt;color:var(--ink-soft);border-top:1.5px solid var(--line);padding-top:16px;line-height:1.8}
+  .pdf-item{display:grid;grid-template-columns:62mm 1fr;gap:8mm;padding:7mm 0;border-bottom:1px solid var(--line);page-break-inside:avoid}
+  .pdf-item .ph{width:62mm;height:48mm;background:var(--mint);border-radius:4px;overflow:hidden;display:grid;place-items:center}
+  .pdf-item .ph img{width:100%;height:100%;object-fit:cover}
+  .pdf-item .cat{font-family:var(--font-mono);font-size:8pt;letter-spacing:.12em;color:var(--teal);text-transform:uppercase}
+  .pdf-item h3{font-family:var(--font-display);font-size:12.5pt;margin:2px 0}
+  .pdf-item .model{font-family:var(--font-mono);font-size:9pt;color:var(--teal);margin-bottom:4px}
+  .pdf-item p{font-size:9.5pt;color:var(--ink-soft);margin-bottom:5px}
+  .pdf-item ul{list-style:none;font-size:9pt;color:var(--ink-soft)}
+  .pdf-item li::before{content:"▸ ";color:var(--cyan)}
+  .pdf-item .price{font-family:var(--font-display);font-weight:700;color:var(--teal-deep);font-size:11.5pt;margin-top:5px}
+  .pdf-foot{position:fixed;bottom:0;left:0;right:0;font-family:var(--font-mono);font-size:8pt;color:var(--ink-soft);display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:4px}
+}
+
+/* ───── จอเล็ก ───── */
+@media (max-width:880px){
+  .hero-grid,.about-grid,.contact-inner,.detail{grid-template-columns:1fr}
+  .detail .photo{min-height:220px}
+  .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--surface);flex-direction:column;padding:18px 24px;border-bottom:1px solid var(--line);gap:14px;align-items:flex-start}
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- ════════ แถบนำทาง ════════ -->
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 4v16M4 12h16" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>
+      </span>
+      <span id="nav-company">MEDPRO</span>
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#catalog">สินค้าของเรา</a>
+      <a href="#about">เกี่ยวกับเรา</a>
+      <a href="#contact">ติดต่อเรา</a>
+      <button class="btn btn-primary btn-sm" onclick="makePDF()">⬇ แคตตาล็อก PDF</button>
+    </nav>
+    <button class="menu-btn" aria-label="เมนู" onclick="document.getElementById('nav-links').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<!-- ════════ ฮีโร่ ════════ -->
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Medical Equipment Supplier</span>
+      <h1 id="hero-title">เครื่องมือแพทย์มาตรฐานสากล<br>เพื่อทุกชีวิต<em>ที่ไว้วางใจ</em></h1>
+      <p class="lead" id="hero-about"></p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#catalog">ดูแคตตาล็อกสินค้า</a>
+        <button class="btn btn-ghost" onclick="makePDF()">ดาวน์โหลดเป็น PDF</button>
+      </div>
+    </div>
+    <div class="device-card" id="hero-card"></div>
+  </div>
+  <div class="ecg-band" aria-hidden="true">
+    <svg viewBox="0 0 1200 96" preserveAspectRatio="none">
+      <g class="ecg-grid" id="ecg-grid"></g>
+      <path class="ecg-path" d="M0,52 L120,52 L150,52 L165,30 L180,72 L195,52 L260,52 L300,52 L330,46 L350,52 L470,52 L500,52 L515,18 L532,84 L548,52 L640,52 L700,52 L730,46 L750,52 L870,52 L900,52 L915,30 L930,72 L945,52 L1040,52 L1080,46 L1100,52 L1200,52"/>
+    </svg>
+  </div>
+</div>
+
+<!-- ════════ แคตตาล็อกสินค้า ════════ -->
+<section id="catalog">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Product Catalog</span>
+      <h2>แคตตาล็อกสินค้าออนไลน์</h2>
+    </div>
+    <div class="catalog-tools">
+      <div class="search-box">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#0E5C63" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="#0E5C63" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="ค้นหาชื่อสินค้า รุ่น หรือยี่ห้อ…" oninput="renderCatalog()">
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- ════════ เกี่ยวกับเรา ════════ -->
+<section id="about" style="background:var(--mint)">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow">About Us</span>
+      <h2 style="font-size:1.8rem;margin:8px 0 16px" id="about-company"></h2>
+      <p id="about-text"></p>
+    </div>
+    <div class="value-list">
+      <div class="value"><b>สินค้ามาตรฐานสากล</b><span>ผลิตภัณฑ์ผ่านการรับรองมาตรฐานและขึ้นทะเบียนถูกต้องตามกฎหมาย</span></div>
+      <div class="value"><b>ทีมวิศวกรมืออาชีพ</b><span>บริการติดตั้ง สอบเทียบ และอบรมการใช้งานโดยวิศวกรชีวการแพทย์</span></div>
+      <div class="value"><b>บริการหลังการขาย</b><span>ดูแลซ่อมบำรุงและอะไหล่ตลอดอายุการใช้งาน พร้อมสัญญาบริการรายปี</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ ติดต่อเรา ════════ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-inner">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2>ติดต่อฝ่ายขาย<br>และขอใบเสนอราคา</h2>
+          <p style="margin-top:14px;color:#BFDDDB;font-size:.95rem">ยินดีให้คำปรึกษาการจัดซื้อจัดจ้าง พร้อมจัดทำสเปกและเอกสารประกอบครบถ้วน</p>
+        </div>
+        <ul class="contact-list">
+          <li><span class="ic">☎</span><span><b>โทรศัพท์</b><br><span id="c-phone"></span></span></li>
+          <li><span class="ic">✉</span><span><b>อีเมล</b><br><span id="c-email"></span></span></li>
+          <li><span class="ic">◴</span><span><b>LINE Official</b><br><span id="c-line"></span></span></li>
+          <li><span class="ic">⌂</span><span><b>ที่อยู่</b><br><span id="c-address"></span></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site wrap">
+  <span id="foot-company"></span>
+  <span>เว็บไซต์และแคตตาล็อกออนไลน์ · อัปเดตข้อมูลผ่านปุ่ม “จัดการสินค้า”</span>
+</footer>
+
+<!-- ════════ โมดัลรายละเอียดสินค้า ════════ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="backdrop" onclick="closeModal()"></div>
+  <div class="panel">
+    <button class="close" onclick="closeModal()" aria-label="ปิด">✕</button>
+    <div class="detail" id="detail"></div>
+  </div>
+</div>
+
+<!-- ════════ ปุ่ม + แผงจัดการสินค้า ════════ -->
+<button class="btn btn-amber admin-fab" onclick="openAdmin()">⚙ จัดการสินค้า</button>
+
+<div class="drawer" id="drawer">
+  <div class="backdrop" onclick="closeAdmin()"></div>
+  <div class="sheet">
+    <div class="sheet-head">
+      <h3>จัดการสินค้าและข้อมูลบริษัท</h3>
+      <button class="btn btn-ghost btn-sm" onclick="closeAdmin()">ปิด</button>
+    </div>
+    <div class="sheet-body">
+
+      <div class="note">
+        💡 <b>วิธีบันทึกข้อมูลถาวร:</b> หลังแก้ไขเสร็จ กดปุ่ม <b>“บันทึกเป็นไฟล์เว็บไซต์”</b> ระบบจะดาวน์โหลดไฟล์ HTML ใหม่ที่ฝังข้อมูลและรูปทั้งหมดไว้แล้ว นำไฟล์นั้นไปใช้แทนไฟล์เดิมได้ทันที (หรือใช้ส่งออก/นำเข้า JSON เพื่อสำรองเฉพาะข้อมูล)
+      </div>
+
+      <div class="admin-actions">
+        <button class="btn btn-primary btn-sm" onclick="saveWebsite()">💾 บันทึกเป็นไฟล์เว็บไซต์</button>
+        <button class="btn btn-ghost btn-sm" onclick="makePDF()">⬇ สร้าง PDF</button>
+        <button class="btn btn-ghost btn-sm" onclick="exportJSON()">ส่งออก JSON</button>
+        <button class="btn btn-ghost btn-sm" onclick="document.getElementById('import-file').click()">นำเข้า JSON</button>
+        <input type="file" id="import-file" accept="application/json" hidden onchange="importJSON(this)">
+      </div>
+
+      <!-- ฟอร์มเพิ่ม/แก้ไขสินค้า -->
+      <form class="form" id="product-form" onsubmit="return saveProduct(event)">
+        <h4 id="form-title">＋ เพิ่มสินค้าใหม่</h4>
+        <input type="hidden" id="f-id">
+        <div class="field">
+          <label>รูปภาพสินค้า</label>
+          <div class="img-drop" id="img-drop" onclick="document.getElementById('f-image').click()">
+            <span id="img-drop-text">คลิกเพื่อเลือกรูปภาพ (JPG / PNG)</span>
+          </div>
+          <input type="file" id="f-image" accept="image/*" hidden onchange="readImage(this)">
+        </div>
+        <div class="field"><label>ชื่อสินค้า *</label><input id="f-name" required placeholder="เช่น เครื่องวัดความดันโลหิตอัตโนมัติ"></div>
+        <div class="two">
+          <div class="field"><label>รุ่น (Model)</label><input id="f-model" placeholder="เช่น BP-300"></div>
+          <div class="field"><label>ยี่ห้อ</label><input id="f-brand" placeholder="เช่น OmniCare"></div>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label>หมวดหมู่ *</label>
+            <input id="f-category" required list="cat-list" placeholder="เลือกหรือพิมพ์หมวดใหม่">
+            <datalist id="cat-list"></datalist>
+          </div>
+          <div class="field"><label>ราคา (บาท)</label><input id="f-price" type="number" min="0" step="1" placeholder="0 = แสดง “สอบถามราคา”"></div>
+        </div>
+        <div class="field"><label>รายละเอียดสินค้า</label><textarea id="f-desc" placeholder="คำอธิบายสั้น ๆ เกี่ยวกับสินค้า"></textarea></div>
+        <div class="field">
+          <label>คุณสมบัติเด่น (บรรทัดละ 1 ข้อ)</label>
+          <textarea id="f-specs" placeholder="หน้าจอสัมผัส 10 นิ้ว&#10;แบตเตอรี่ 8 ชั่วโมง"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-ghost btn-sm" onclick="resetForm()">ล้างฟอร์ม</button>
+          <button type="submit" class="btn btn-primary btn-sm" id="form-submit">บันทึกสินค้า</button>
+        </div>
+      </form>
+
+      <!-- รายการสินค้า -->
+      <div>
+        <h4 style="font-family:var(--font-display);color:var(--teal-deep);margin-bottom:10px">รายการสินค้าทั้งหมด (<span id="count">0</span>)</h4>
+        <div class="admin-list" id="admin-list"></div>
+      </div>
+
+      <!-- ข้อมูลบริษัท -->
+      <form class="form" onsubmit="return saveSettings(event)">
+        <h4>ข้อมูลบริษัท</h4>
+        <div class="field"><label>ชื่อบริษัท (อังกฤษ)</label><input id="s-company"></div>
+        <div class="field"><label>ชื่อบริษัท (ไทย)</label><input id="s-companyTh"></div>
+        <div class="field"><label>สโลแกน</label><input id="s-tagline"></div>
+        <div class="field"><label>เกี่ยวกับบริษัท</label><textarea id="s-about"></textarea></div>
+        <div class="two">
+          <div class="field"><label>โทรศัพท์</label><input id="s-phone"></div>
+          <div class="field"><label>อีเมล</label><input id="s-email"></div>
+        </div>
+        <div class="two">
+          <div class="field"><label>LINE</label><input id="s-line"></div>
+          <div class="field"><label>ที่อยู่</label><input id="s-address"></div>
+        </div>
+        <div class="form-actions"><button class="btn btn-primary btn-sm" type="submit">บันทึกข้อมูลบริษัท</button></div>
+      </form>
+
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div id="pdf-root"></div>
+
+<script>
+/* ════════ โหลดข้อมูล ════════ */
+const DATA = JSON.parse(document.getElementById('site-data').textContent);
+let products = DATA.products || [];
+let settings = DATA.settings || {};
+let activeCat = 'ทั้งหมด';
+let pendingImage = null;
+
+const baht = n => (!n || n <= 0) ? 'สอบถามราคา' : '฿' + Number(n).toLocaleString('th-TH');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* รูป placeholder กรณียังไม่ใส่รูป */
+function placeholder(model){
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+    <rect width="400" height="300" fill="#E2F1F0"/>
+    <g stroke="#BFDDDB" stroke-width="1">${Array.from({length:10},(_,i)=>`<line x1="${i*40}" y1="0" x2="${i*40}" y2="300"/>`).join('')}
+    ${Array.from({length:8},(_,i)=>`<line x1="0" y1="${i*40}" x2="400" y2="${i*40}"/>`).join('')}</g>
+    <g transform="translate(200,128)"><rect x="-26" y="-26" width="52" height="52" rx="12" fill="#0E5C63"/>
+    <path d="M0,-13 V13 M-13,0 H13" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
+    <text x="200" y="196" text-anchor="middle" font-family="monospace" font-size="17" fill="#0E5C63">${esc(model||'MEDPRO')}</text>
+  </svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
+const imgSrc = p => p.image || placeholder(p.model);
+
+/* ════════ แสดงผลหน้าเว็บ ════════ */
+function applySettings(){
+  const shortName = (settings.company||'MEDPRO').split(' ')[0];
+  document.getElementById('nav-company').textContent = shortName;
+  document.title = shortName + ' — เครื่องมือแพทย์ครบวงจร';
+  document.getElementById('hero-about').textContent = settings.tagline ? settings.tagline + ' — ' + (settings.about||'') : (settings.about||'');
+  document.getElementById('about-company').textContent = settings.companyTh || settings.company || '';
+  document.getElementById('about-text').textContent = settings.about || '';
+  document.getElementById('c-phone').textContent = settings.phone || '-';
+  document.getElementById('c-email').textContent = settings.email || '-';
+  document.getElementById('c-line').textContent = settings.line || '-';
+  document.getElementById('c-address').textContent = settings.address || '-';
+  document.getElementById('foot-company').textContent = '© ' + new Date().getFullYear() + ' ' + (settings.company||'');
+}
+
+function heroCard(){
+  const p = products[0];
+  const el = document.getElementById('hero-card');
+  if(!p){ el.innerHTML = '<p style="color:var(--ink-soft)">เพิ่มสินค้าชิ้นแรกผ่านปุ่ม “จัดการสินค้า”</p>'; return; }
+  el.innerHTML = `
+    <span class="tag">FEATURED</span>
+    <h3>${esc(p.name)}</h3>
+    <div class="model">MODEL ${esc(p.model||'-')} · ${esc(p.brand||'')}</div>
+    <ul>${(p.specs||[]).slice(0,4).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`;
+}
+
+function categories(){
+  return ['ทั้งหมด', ...new Set(products.map(p=>p.category).filter(Boolean))];
+}
+
+function renderChips(){
+  document.getElementById('chips').innerHTML = categories().map(c =>
+    `<button class="chip ${c===activeCat?'active':''}" onclick="setCat('${esc(c)}')">${esc(c)}</button>`).join('');
+  document.getElementById('cat-list').innerHTML = categories().slice(1).map(c=>`<option value="${esc(c)}">`).join('');
+}
+function setCat(c){ activeCat = c; renderChips(); renderCatalog(); }
+
+function renderCatalog(){
+  const q = (document.getElementById('search').value||'').toLowerCase();
+  const list = products.filter(p =>
+    (activeCat==='ทั้งหมด' || p.category===activeCat) &&
+    (p.name + ' ' + (p.model||'') + ' ' + (p.brand||'')).toLowerCase().includes(q));
+  const grid = document.getElementById('grid');
+  if(!list.length){ grid.innerHTML = '<div class="empty">ไม่พบสินค้าที่ค้นหา — ลองเปลี่ยนคำค้นหรือหมวดหมู่</div>'; return; }
+  grid.innerHTML = list.map(p => `
+    <article class="card" onclick="openProduct('${p.id}')">
+      <div class="thumb"><img src="${imgSrc(p)}" alt="${esc(p.name)}" loading="lazy"></div>
+      <div class="body">
+        <span class="cat">${esc(p.category||'')}</span>
+        <h3>${esc(p.name)}</h3>
+        <span class="model-strip">MODEL ${esc(p.model||'-')}</span>
+        <div class="price">${baht(p.price)}</div>
+      </div>
+    </article>`).join('');
+}
+
+function openProduct(id){
+  const p = products.find(x=>x.id===id); if(!p) return;
+  document.getElementById('detail').innerHTML = `
+    <div class="photo"><img src="${imgSrc(p)}" alt="${esc(p.name)}"></div>
+    <div class="info">
+      <span class="cat">${esc(p.category||'')}</span>
+      <h3>${esc(p.name)}</h3>
+      <div class="model">MODEL ${esc(p.model||'-')} · ${esc(p.brand||'')}</div>
+      <p>${esc(p.desc||'')}</p>
+      <ul>${(p.specs||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
+      <div class="price">${baht(p.price)}</div>
+      <a class="btn btn-primary" href="#contact" onclick="closeModal()">ขอใบเสนอราคา</a>
+    </div>`;
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(){ document.getElementById('modal').classList.remove('open'); document.body.style.overflow=''; }
+document.addEventListener('keydown', e => { if(e.key==='Escape'){ closeModal(); closeAdmin(); }});
+
+/* ════════ โหมดจัดการ ════════ */
+function openAdmin(){ document.getElementById('drawer').classList.add('open'); renderAdmin(); fillSettings(); document.body.style.overflow='hidden'; }
+function closeAdmin(){ document.getElementById('drawer').classList.remove('open'); document.body.style.overflow=''; }
+
+function renderAdmin(){
+  document.getElementById('count').textContent = products.length;
+  document.getElementById('admin-list').innerHTML = products.map(p => `
+    <div class="admin-item">
+      <div class="mini"><img src="${imgSrc(p)}" alt=""></div>
+      <div class="t"><b>${esc(p.name)}</b><span>${esc(p.model||'-')} · ${esc(p.category||'')}</span></div>
+      <button class="btn btn-ghost btn-sm" onclick="editProduct('${p.id}')">แก้ไข</button>
+      <button class="btn btn-danger btn-sm" onclick="deleteProduct('${p.id}')">ลบ</button>
+    </div>`).join('') || '<div class="empty">ยังไม่มีสินค้า</div>';
+}
+
+function readImage(input){
+  const file = input.files[0]; if(!file) return;
+  if(file.size > 2.5*1024*1024 && !confirm('ไฟล์รูปมีขนาดใหญ่ (>2.5MB) อาจทำให้ไฟล์เว็บไซต์ใหญ่ขึ้น ต้องการใช้รูปนี้หรือไม่?')){ input.value=''; return; }
+  const r = new FileReader();
+  r.onload = () => {
+    // ย่อรูปอัตโนมัติให้กว้างไม่เกิน 1200px เพื่อไฟล์ไม่บวม
+    const img = new Image();
+    img.onload = () => {
+      const max = 1200, scale = Math.min(1, max/img.width);
+      const cv = document.createElement('canvas');
+      cv.width = Math.round(img.width*scale); cv.height = Math.round(img.height*scale);
+      cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);
+      pendingImage = cv.toDataURL('image/jpeg', .85);
+      document.getElementById('img-drop').innerHTML = `<img src="${pendingImage}" alt=""><span>คลิกเพื่อเปลี่ยนรูป</span>`;
+    };
+    img.src = r.result;
+  };
+  r.readAsDataURL(file);
+}
+
+function saveProduct(e){
+  e.preventDefault();
+  const id = document.getElementById('f-id').value;
+  const data = {
+    name: document.getElementById('f-name').value.trim(),
+    model: document.getElementById('f-model').value.trim(),
+    brand: document.getElementById('f-brand').value.trim(),
+    category: document.getElementById('f-category').value.trim(),
+    price: Number(document.getElementById('f-price').value)||0,
+    desc: document.getElementById('f-desc').value.trim(),
+    specs: document.getElementById('f-specs').value.split('\n').map(s=>s.trim()).filter(Boolean)
+  };
+  if(id){
+    const p = products.find(x=>x.id===id);
+    Object.assign(p, data);
+    if(pendingImage) p.image = pendingImage;
+    toast('แก้ไขสินค้าเรียบร้อย');
+  }else{
+    products.push({ id:'p'+Date.now(), ...data, image: pendingImage });
+    toast('เพิ่มสินค้าใหม่เรียบร้อย');
+  }
+  resetForm(); refresh(); renderAdmin();
+  return false;
+}
+
+function editProduct(id){
+  const p = products.find(x=>x.id===id); if(!p) return;
+  document.getElementById('form-title').textContent = '✎ แก้ไขสินค้า';
+  document.getElementById('form-submit').textContent = 'บันทึกการแก้ไข';
+  document.getElementById('f-id').value = p.id;
+  document.getElementById('f-name').value = p.name||'';
+  document.getElementById('f-model').value = p.model||'';
+  document.getElementById('f-brand').value = p.brand||'';
+  document.getElementById('f-category').value = p.category||'';
+  document.getElementById('f-price').value = p.price||'';
+  document.getElementById('f-desc').value = p.desc||'';
+  document.getElementById('f-specs').value = (p.specs||[]).join('\n');
+  pendingImage = null;
+  document.getElementById('img-drop').innerHTML = `<img src="${imgSrc(p)}" alt=""><span>คลิกเพื่อเปลี่ยนรูป</span>`;
+  document.getElementById('product-form').scrollIntoView({behavior:'smooth'});
+}
+
+function deleteProduct(id){
+  const p = products.find(x=>x.id===id);
+  if(!confirm('ต้องการลบ “' + p.name + '” หรือไม่?')) return;
+  products = products.filter(x=>x.id!==id);
+  toast('ลบสินค้าแล้ว'); refresh(); renderAdmin();
+}
+
+function resetForm(){
+  document.getElementById('product-form').reset();
+  document.getElementById('f-id').value = '';
+  document.getElementById('form-title').textContent = '＋ เพิ่มสินค้าใหม่';
+  document.getElementById('form-submit').textContent = 'บันทึกสินค้า';
+  document.getElementById('img-drop').innerHTML = '<span id="img-drop-text">คลิกเพื่อเลือกรูปภาพ (JPG / PNG)</span>';
+  pendingImage = null;
+}
+
+function fillSettings(){
+  for(const k of ['company','companyTh','tagline','about','phone','email','line','address'])
+    document.getElementById('s-'+k).value = settings[k]||'';
+}
+function saveSettings(e){
+  e.preventDefault();
+  for(const k of ['company','companyTh','tagline','about','phone','email','line','address'])
+    settings[k] = document.getElementById('s-'+k).value.trim();
+  applySettings(); toast('บันทึกข้อมูลบริษัทแล้ว');
+  return false;
+}
+
+/* ════════ บันทึก / ส่งออก ════════ */
+function currentJSON(){ return JSON.stringify({settings, products}, null, 2); }
+
+function saveWebsite(){
+  const clone = document.documentElement.cloneNode(true);
+  clone.querySelector('#site-data').textContent = '\n' + currentJSON() + '\n';
+  clone.querySelector('#drawer').classList.remove('open');
+  clone.querySelector('#modal').classList.remove('open');
+  clone.querySelector('#pdf-root').innerHTML = '';
+  const html = '<!DOCTYPE html>\n' + clone.outerHTML;
+  download(new Blob([html], {type:'text/html;charset=utf-8'}), 'medpro-website.html');
+  toast('ดาวน์โหลดไฟล์เว็บไซต์ใหม่แล้ว — นำไปใช้แทนไฟล์เดิมได้เลย');
+}
+
+function exportJSON(){
+  download(new Blob([currentJSON()], {type:'application/json'}), 'medpro-data.json');
+  toast('ส่งออกข้อมูลเป็น JSON แล้ว');
+}
+
+function importJSON(input){
+  const file = input.files[0]; if(!file) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try{
+      const d = JSON.parse(r.result);
+      if(d.products) products = d.products;
+      if(d.settings) settings = d.settings;
+      refresh(); renderAdmin(); fillSettings(); applySettings();
+      toast('นำเข้าข้อมูลเรียบร้อย');
+    }catch{ alert('ไฟล์ JSON ไม่ถูกต้อง'); }
+    input.value='';
+  };
+  r.readAsText(file);
+}
+
+function download(blob, name){
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click();
+  setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 800);
+}
+
+/* ════════ สร้างแคตตาล็อก PDF ════════ */
+function makePDF(){
+  const today = new Date().toLocaleDateString('th-TH', {year:'numeric', month:'long', day:'numeric'});
+  const items = (activeCat==='ทั้งหมด') ? products : products.filter(p=>p.category===activeCat);
+  document.getElementById('pdf-root').innerHTML = `
+    <div class="pdf-cover">
+      <div class="mono">PRODUCT CATALOG · ${new Date().getFullYear()}</div>
+      <h1>${esc(settings.companyTh||settings.company||'')}</h1>
+      <h2>${esc(settings.tagline||'')}</h2>
+      <div class="meta">
+        ${esc(settings.company||'')}<br>
+        โทร ${esc(settings.phone||'-')} · อีเมล ${esc(settings.email||'-')} · LINE ${esc(settings.line||'-')}<br>
+        ${esc(settings.address||'')}<br>
+        จัดทำเมื่อ ${today} · จำนวนสินค้า ${items.length} รายการ${activeCat!=='ทั้งหมด' ? ' · หมวด '+esc(activeCat) : ''}
+      </div>
+    </div>
+    ${items.map(p=>`
+      <div class="pdf-item">
+        <div class="ph"><img src="${imgSrc(p)}" alt=""></div>
+        <div>
+          <span class="cat">${esc(p.category||'')}</span>
+          <h3>${esc(p.name)}</h3>
+          <div class="model">MODEL ${esc(p.model||'-')} · ${esc(p.brand||'')}</div>
+          <p>${esc(p.desc||'')}</p>
+          <ul>${(p.specs||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
+          <div class="price">${baht(p.price)}</div>
+        </div>
+      </div>`).join('')}
+    <div class="pdf-foot"><span>${esc(settings.company||'')}</span><span>${esc(settings.phone||'')} · ${esc(settings.email||'')}</span></div>`;
+  setTimeout(()=>window.print(), 250);
+}
+
+/* ════════ อื่น ๆ ════════ */
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(t._h); t._h = setTimeout(()=>t.classList.remove('show'), 2600);
+}
+
+function refresh(){ renderChips(); renderCatalog(); heroCard(); }
+
+/* ตาราง ECG พื้นหลัง */
+(function(){
+  const g = document.getElementById('ecg-grid');
+  let s = '';
+  for(let x=0;x<=1200;x+=40) s += `<line x1="${x}" y1="0" x2="${x}" y2="96"/>`;
+  for(let y=0;y<=96;y+=24) s += `<line x1="0" y1="${y}" x2="1200" y2="${y}"/>`;
+  g.innerHTML = s;
+})();
+
+/* ปิดเมนูมือถือเมื่อกดลิงก์ */
+document.getElementById('nav-links').addEventListener('click', e=>{
+  if(e.target.tagName==='A') document.getElementById('nav-links').classList.remove('open');
+});
+
+applySettings(); refresh();
+</script>
+</body>
+</html>
